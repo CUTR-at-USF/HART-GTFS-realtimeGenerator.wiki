@@ -1,1 +1,0 @@
-Welcome to the HART-GTFS-realtimeGenerator wiki!
