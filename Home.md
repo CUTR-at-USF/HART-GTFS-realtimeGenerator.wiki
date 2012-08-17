@@ -1,8 +1,8 @@
-This project retrieves real-time transit data from Hillsborough Area Regional Transit (HART)'s Automatic Vehicle Location (AVL) system and formats the data into the General Transit Feed Specification (GTFS)-realtime format.
+This project retrieves real-time transit data from [Hillsborough Area Regional Transit (HART)'s](http://www.gohart.org/) Automatic Vehicle Location (AVL) system and formats the data into the [General Transit Feed Specification (GTFS)-realtime format](https://developers.google.com/transit/gtfs-realtime/).
 
-In this project, we support 2 features of GTFS-realtime for HART: 
-* Trip Updates
-* Vehicle Positions
+In this project, we serve up two types of GTFS-realtime data for HART: 
+* [Trip Updates](https://developers.google.com/transit/gtfs-realtime/trip-updates)
+* [Vehicle Positions](https://developers.google.com/transit/gtfs-realtime/vehicle-positions)
 
 Below are the 5 arguments that we can feed into the program:
 
