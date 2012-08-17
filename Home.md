@@ -21,4 +21,4 @@ Execute the following on the command line to start the software that retrieves t
       --vehiclePositionsPath=C:\Test\vehiclePositions.pb 
       --refreshInterval=20
 
-While the application is running, we can check the realtime feeds by browsing _**http://localhost:8088/trip-updates**_ to see the feed in Protocol Buffer format or browsing _**http://localhost:8088/trip-updates?debug**_ to see the feed in text.
+While the application is running, we can check the realtime feeds by browsing _**http://localhost:8088/trip-updates**_ to see the Trip Updates feed in Protocol Buffer format or browsing _**http://localhost:8088/trip-updates?debug**_ to see the Trip Updates feed in plain text.  Similar links are available for the Vehicle Positions feed.
