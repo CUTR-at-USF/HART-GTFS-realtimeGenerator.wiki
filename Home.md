@@ -1,4 +1,10 @@
-In this project, we support 2 features of HART GTFS realtime: Trip Updates and Vehicle Positions. Below are the 5 arguments that we can feed into the program:
+This project retrieves real-time transit data from Hillsborough Area Regional Transit (HART)'s Automatic Vehicle Location (AVL) system and formats the data into the General Transit Feed Specification (GTFS)-realtime format.
+
+In this project, we support 2 features of GTFS-realtime for HART: 
+* Trip Updates
+* Vehicle Positions
+
+Below are the 5 arguments that we can feed into the program:
 
 1. **tripUpdatesUrl** - The url tripUpdates feed will be located
 2. **vehiclePositionsUrl** - The url vehiclePositions feed will be located 
@@ -6,7 +12,7 @@ In this project, we support 2 features of HART GTFS realtime: Trip Updates and V
 4. **vehiclePositionsPath** - The location on disk where vehiclePositions feed will be stored
 5. **refreshInterval** - The amount of time (in second) between two consecutive queries to update new information. The default time is set to **_30 seconds_**. 
 
-Here is a sample run of this application:
+Execute the following on the command line to start the software that retrieves the real-time data from HART and hosts the Trip Updates and Vehicle Positions GTFS-realtime files on a web server:
 
     java -jar cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar 
       --tripUpdatesUrl=http://localhost:8088/trip-updates  
