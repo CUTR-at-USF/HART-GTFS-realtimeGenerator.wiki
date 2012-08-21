@@ -1,8 +1,10 @@
-This project retrieves real-time transit data from [Hillsborough Area Regional Transit (HART)'s](http://www.gohart.org/) OrbCAD Automatic Vehicle Location (AVL) system and formats the data into the [General Transit Feed Specification (GTFS)-realtime format](https://developers.google.com/transit/gtfs-realtime/).  We use the [OneBusAway GTFS-realtime Exporter software](https://github.com/OneBusAway/onebusaway-gtfs-realtime-exporter/wiki/) to help produce and serve the GTFS-realtime feed.
+This project retrieves real-time transit data from [Hillsborough Area Regional Transit (HART)'s](http://www.gohart.org/) OrbCAD Automatic Vehicle Location (AVL) system and formats the data into the [General Transit Feed Specification (GTFS)-realtime format](https://developers.google.com/transit/gtfs-realtime/).  
 
 In this project, we serve up two types of GTFS-realtime data for HART: 
 * [Trip Updates](https://developers.google.com/transit/gtfs-realtime/trip-updates)
 * [Vehicle Positions](https://developers.google.com/transit/gtfs-realtime/vehicle-positions)
+
+We use the [OneBusAway GTFS-realtime Exporter software](https://github.com/OneBusAway/onebusaway-gtfs-realtime-exporter/wiki/) to help produce and serve the GTFS-realtime feed.
 
 ## Running the application
 
@@ -28,9 +30,9 @@ Execute the following via the command line to start the software that retrieves 
 ### Trip Updates Feed
 While the application is running, we can check the Trip Updates feed by browsing to links in an internet browser:
 * Check _**http://localhost:8088/trip-updates?debug**_ to see the Trip Updates feed in plain text, for debugging purposes.
-* Check _**http://localhost:8088/trip-updates**_ to see the feed in [Protocol Buffer format](https://developers.google.com/transit/gtfs-realtime/gtfs-realtime-proto), which is the default GTFS-realtime format.
+* Check _**http://localhost:8088/trip-updates**_ to see the feed in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
  
 ### Vehicle Positions Feed
 While the application is running, we can check the Vehicle Positions feed by browsing to links in an internet browser:
 * Check _**http://localhost:8088/vehicle-positions?debug**_ to see the feed in plain text, for debugging purposes.
-* Check _**http://localhost:8088/vehicle-positions**_ to see the feed in [Protocol Buffer format](https://developers.google.com/transit/gtfs-realtime/gtfs-realtime-proto), which is the default GTFS-realtime format.
+* Check _**http://localhost:8088/vehicle-positions**_ to see the feed in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
