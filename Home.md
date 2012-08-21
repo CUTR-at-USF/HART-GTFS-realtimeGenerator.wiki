@@ -6,6 +6,10 @@ In this project, we serve up two types of GTFS-realtime data for HART:
 
 We use the [OneBusAway GTFS-realtime Exporter project](https://github.com/OneBusAway/onebusaway-gtfs-realtime-exporter/wiki/) to help produce and serve the GTFS-realtime feed.
 
+Here's the architecture that is being used, with this project ("HART GTFS-realtime Generator") being the module in the middle:
+
+<img src="https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki/HART_OrbCAD_GTFS-realtime_architecture.png" width="690" height="248" align=center title="Test Title"/>
+
 ## Running the application
 
 Below are the 5 arguments that we can feed into the program:
