@@ -28,11 +28,11 @@ Execute the following via the command line to start the software that retrieves 
 ## Testing the application
 
 ### Trip Updates Feed
-While the application is running, we can check the Trip Updates feed by browsing to links in an internet browser:
+While the application is running, we can check the Trip Updates feed by browsing to links in an internet browser *on the machine this application is running on*:
 * Check `http://localhost:8088/trip-updates?debug` to see the Trip Updates feed in plain text, for debugging purposes.
 * Check `http://localhost:8088/trip-updates` to see the feed in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
  
 ### Vehicle Positions Feed
-While the application is running, we can check the Vehicle Positions feed by browsing to links in an internet browser:
+While the application is running, we can check the Vehicle Positions feed by browsing to following links in an internet browser *on the machine this application is running on*:
 * Check `http://localhost:8088/vehicle-positions?debug` to see the feed in plain text, for debugging purposes.
 * Check `http://localhost:8088/vehicle-positions` to see the feed in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
