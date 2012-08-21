@@ -4,6 +4,8 @@ In this project, we serve up two types of GTFS-realtime data for HART:
 * [Trip Updates](https://developers.google.com/transit/gtfs-realtime/trip-updates)
 * [Vehicle Positions](https://developers.google.com/transit/gtfs-realtime/vehicle-positions)
 
+These GTFS-realtime feeds can be consumed by applications such as [OneBusAway](http://onebusaway.org/) to provide real-time transit data updates.
+
 We use the [OneBusAway GTFS-realtime Exporter project](https://github.com/OneBusAway/onebusaway-gtfs-realtime-exporter/wiki/) to help produce and serve the GTFS-realtime feed.
 
 ## Running the application
