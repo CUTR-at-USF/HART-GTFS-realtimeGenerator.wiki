@@ -4,6 +4,8 @@ In this project, we serve up two types of GTFS-realtime data for HART:
 * [Trip Updates](https://developers.google.com/transit/gtfs-realtime/trip-updates)
 * [Vehicle Positions](https://developers.google.com/transit/gtfs-realtime/vehicle-positions)
 
+## Running the application
+
 Below are the 5 arguments that we can feed into the program:
 
 1. **tripUpdatesUrl** - The url tripUpdates feed will be located
@@ -21,4 +23,14 @@ Execute the following via the command line to start the software that retrieves 
       --vehiclePositionsPath=C:\Test\vehiclePositions.pb 
       --refreshInterval=20
 
-While the application is running, we can check the realtime feeds by browsing _**http://localhost:8088/trip-updates**_ to see the Trip Updates feed in Protocol Buffer format or browsing _**http://localhost:8088/trip-updates?debug**_ to see the Trip Updates feed in plain text.  Similar links are available for the Vehicle Positions feed.
+## Testing the application
+
+### Trip Updates Feed
+While the application is running, we can check the Trip Updates feed by browsing to links in an internet browser:
+* Check _**http://localhost:8088/trip-updates?debug**_ to see the Trip Updates feed in plain text, for debugging purposes.
+* Check _**http://localhost:8088/trip-updates**_ to see the feed in [Protocol Buffer format](https://developers.google.com/transit/gtfs-realtime/gtfs-realtime-proto), which is the default GTFS-realtime format.
+ 
+### Vehicle Positions Feed
+While the application is running, we can check the Vehicle Positions feed by browsing to links in an internet browser:
+* Check _**http://localhost:8088/vehicle-positions?debug**_ to see the feed in plain text, for debugging purposes.
+* Check _**http://localhost:8088/vehicle-positions**_ to see the feed in [Protocol Buffer format](https://developers.google.com/transit/gtfs-realtime/gtfs-realtime-proto), which is the default GTFS-realtime format.
