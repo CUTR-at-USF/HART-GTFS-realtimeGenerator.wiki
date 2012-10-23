@@ -40,3 +40,7 @@ While the application is running, we can check the Trip Updates feed by browsing
 While the application is running, we can check the Vehicle Positions feed by browsing to following links in an internet browser *on the machine this application is running on*:
 * Check `http://localhost:8088/vehicle-positions?debug` to see the feed in plain text, for HART debugging purposes only.
 * Check `http://localhost:8088/vehicle-positions` to see the feed in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
+
+## Deployment of this application
+
+This application is currently serving data to the [OneBusAway Tampa instance](www.usf.edu/onebusaway).  Please see the [wiki for this deployment](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki) for details.
