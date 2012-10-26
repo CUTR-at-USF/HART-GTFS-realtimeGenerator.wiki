@@ -36,4 +36,5 @@ If you do <insert action here>, the issue does not happen.
 ~~~
 
 Report issues here:
+
 https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/issues
