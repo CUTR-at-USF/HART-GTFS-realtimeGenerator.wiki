@@ -31,7 +31,8 @@ I'm running <Internet Explorer, Chrome, Firefox> on <Windows 7, Mac OS X, Linux>
 
 **5.	Please provide any additional information below that would help us reproduce the problem, or any additional notes.**
 ~~~
-I've also noticed...  If you do <insert action here>, the issue does not happen.
+I've also noticed...  
+If you do <insert action here>, the issue does not happen.
 ~~~
 
 Report issues here:
