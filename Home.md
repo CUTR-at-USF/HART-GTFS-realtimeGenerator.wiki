@@ -1,4 +1,4 @@
-This project retrieves real-time transit data from [Hillsborough Area Regional Transit (HART)'s](http://www.gohart.org/) OrbCAD Automatic Vehicle Location (AVL) system and formats the data into the [General Transit Feed Specification (GTFS)-realtime format](https://developers.google.com/transit/gtfs-realtime/).  GTFS-realtime feeds can be consumed by applications such as [OneBusAway](http://onebusaway.org/) to provide real-time transit data updates.
+This project retrieves real-time transit data from [Hillsborough Area Regional Transit (HART)'s](http://www.gohart.org/) OrbCAD Automatic Vehicle Location (AVL) system and formats the data into the [General Transit Feed Specification (GTFS)-realtime format](https://developers.google.com/transit/gtfs-realtime/).  GTFS-realtime feeds can be consumed by applications such as [OneBusAway](http://onebusaway.org/) and [Google Transit](http://www.google.com/transit) to provide real-time transit data updates.
 
 In this project, we serve up two types of GTFS-realtime data for HART: 
 * [Trip Updates](https://developers.google.com/transit/gtfs-realtime/trip-updates)
