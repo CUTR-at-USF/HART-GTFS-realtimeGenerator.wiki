@@ -2,11 +2,13 @@ When reporting a data issue for [OneBusAway Tampa](http://www.usf.edu/onebusaway
 
 **1.	What steps will reproduce the problem?**
   
-    a.	Step 1.
+    a.	Step 1 - ...
 
-    b.	Step 2.
+    b.	Step 2 - ...
 
-    c.	Step 3…
+    c.	Step 3 - ...
+
+    ...
 
 **2.	What is the expected output? What do you see instead?**
 
