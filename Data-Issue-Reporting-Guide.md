@@ -1,3 +1,5 @@
+###Issue reporting template
+
 When reporting a data issue for [OneBusAway Tampa](http://www.usf.edu/onebusaway), please copy and paste the following information into the issue tracker, and fill out your answers:
 
 **1.	What steps will reproduce the problem?**
