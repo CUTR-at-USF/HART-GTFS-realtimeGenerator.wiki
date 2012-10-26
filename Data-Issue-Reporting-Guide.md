@@ -7,6 +7,7 @@ When reporting a data issue for [OneBusAway Tampa](http://www.usf.edu/onebusaway
   b.	Step 2.
 
   c.	Step 3…
+
 **2.	What is the expected output? What do you see instead?**
 
 **3.	Please include a direct link to the page you see the data issue on**
