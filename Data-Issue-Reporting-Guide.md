@@ -1,4 +1,4 @@
-###Issue reporting template
+##Issue reporting template
 
 When reporting a data issue for [OneBusAway Tampa](http://www.usf.edu/onebusaway), please copy and paste the following information into the issue tracker, and fill out your answers:
 
@@ -37,6 +37,6 @@ I've also noticed...
 If you do <insert action here>, the issue does not happen.
 ~~~
 
-###Report issues here:
+##Report issues here:
 
 https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/issues
