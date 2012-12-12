@@ -8,7 +8,7 @@ We use the [OneBusAway GTFS-realtime Exporter project](https://github.com/OneBus
 
 Here's the architecture that is being used, with this project ("HART GTFS-realtime Generator") being the module in the middle:
 
-<img src="https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki/HART_OrbCAD_GTFS-realtime_architecture.png" width="690" height="248" align=center title="Test Title"/>
+<img src="https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki/HART_OrbCAD_GTFS-realtime_architecture.png" width="690" height="248" align=center title="GTFS-realtime Generator"/>
 
 ## Running the application
 
