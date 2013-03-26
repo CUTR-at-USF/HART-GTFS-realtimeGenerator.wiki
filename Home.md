@@ -45,7 +45,7 @@ While the application is running, we can check the Vehicle Positions feed by bro
 
 ## Deployment of this application
 
-This application is currently serving data to the [OneBusAway Tampa instance](www.usf.edu/onebusaway).  
+This application is currently serving data to the [OneBusAway Tampa instance](http://www.usf.edu/onebusaway).  
 
 Here's example links to view the information in the plain text debugging format:
 
