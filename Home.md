@@ -27,7 +27,7 @@ Execute the following via the command line to start the software that retrieves 
       --vehiclePositionsUrl=http://localhost:8088/vehicle-positions 
       --tripUpdatesPath=C:\Test\tripUpdates.pb 
       --vehiclePositionsPath=C:\Test\vehiclePositions.pb 
-      --refreshInterval=20
+      --refreshInterval=5
 
 ## Testing the application
 
