@@ -22,7 +22,7 @@ Below are the 5 arguments that we can feed into the program:
 
 Execute the following via the command line to start the software that retrieves the real-time data from HART and hosts the Trip Updates and Vehicle Positions GTFS-realtime files on a web server:
 
-    java -jar cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar 
+    java -jar cutr-gtfs-realtime-hart-1.0.1.jar 
       --tripUpdatesUrl=http://localhost:8088/trip-updates  
       --vehiclePositionsUrl=http://localhost:8088/vehicle-positions 
       --tripUpdatesPath=C:\Test\tripUpdates.pb 
