@@ -12,6 +12,23 @@ Here's the architecture that is being used, with this project ("HART GTFS-realti
 
 ## Running the application
 
+### Setup
+This project expects a file `config.properties`, which contains credential information (e.g., username, password) for the database to be present in the parent directory of the application (which avoids accidentally checking this file into version control).  For example, if the `cutr-gtfs-realtime-hart-1.0.1.jar` file is in the directory `c:\gtfs-realtime-feed`, you would need to put the `config.properties` in the `c:\` directory.
+
+The `config.properties` file should contain the following fields:
+~~~
+host=123.456.789.001
+portNumber=1433
+databaseName=OrbCAD_III
+user=this_is_my_username
+password=this_is_my_password
+~~~
+
+...where `host` is the IP address of your database server, `portNumber` is set to the database access port (`1433` is the default for Microsoft SQL Server), `databaseName` is set to the name of the database that contains the real-time transit info you want to translate to GTFS-realtime, `this_is_my_username` is replaced with the username of the user with permissions to execute queries against the database, and `this_is_my_password` is replaced with the password of that user.
+
+
+### Execution
+
 Below are the 5 arguments that we can feed into the program:
 
 1. **tripUpdatesUrl** - The url tripUpdates feed will be located
@@ -28,6 +45,15 @@ Execute the following via the command line to start the software that retrieves 
       --tripUpdatesPath=C:\Test\tripUpdates.pb 
       --vehiclePositionsPath=C:\Test\vehiclePositions.pb 
       --refreshInterval=5
+
+**NOTE:** HART's SQL Server database is **not** open access.  Therefore, you will not be able to execute a local copy of this application and pull back information from HART.  However, you can point this tool at your own database to test by editing the `config.properties` file to point to your own database.  The [SQL query](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/master/src/main/java/edu/usf/cutr/realtime/hart/sql/RetrieveTransitDataV2.java#L40) that is executed to pull back records is:
+
+~~~
+SELECT [vehicle] as vehicle_id,[latitude],[longitude],[time],[delay],[speed],[bearing],[route] as route_id,
+[trip] as trip_id,[stop] as stop_id,[sequence] as seq FROM h_BusEvents ORDER BY trip_id, vehicle_id, seq ASC;
+~~~
+
+Therefore, if you provide a database table with the name `h_BusEvents` with the same column names in the `[]` and some test data, you should be able to pull back this test data and see it formatted in GTFS-realtime.
 
 ## Testing the application
 
