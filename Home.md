@@ -62,9 +62,10 @@ vehicle,latitude,longitude,time,delay,speed,bearing,route,trip,stop,sequence
 1007,-82.458206,27.955198,20:08.0,-300,0,210,2,909728,4648,55
 2306,-82.479233,27.981339,20:23.0,-180,13,270,14,910705,7378,10
 2308,-82.442924,28.073837,19:00.0,-180,5,165,33,911647,605,13
+...
 ~~~
 
-Full sample input dataset is in a [CSV file here](https://drive.google.com/file/d/0B8oU647elPShLTdQTF9xV2tkYUE/edit?usp=sharing).
+Full example input dataset is in a [CSV file here](https://drive.google.com/file/d/0B8oU647elPShLTdQTF9xV2tkYUE/edit?usp=sharing).
 
 ## Testing the application
 
