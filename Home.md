@@ -87,10 +87,10 @@ This application is currently serving data to the [OneBusAway Tampa instance](ht
 
 Here's example links to view the information in the plain text debugging format:
 
-* *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
-* *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
+* *http://api.tampa.onebusaway.org:8088/trip-updates?debug* - For estimate arrival time updates
+* *http://api.tampa.onebusaway.org:8088/vehicle-positions?debug* - For vehicle positions
 
 ...and Protocol Buffer Format (should be used by apps):
 
-* *http://onebusaway.forest.usf.edu:8088/trip-updates* - For estimate arrival time updates
-* *http://onebusaway.forest.usf.edu:8088/vehicle-positions* - For vehicle positions
+* *http://api.tampa.onebusaway.org:8088/trip-updates* - For estimate arrival time updates
+* *http://api.tampa.onebusaway.org:8088/vehicle-positions* - For vehicle positions
