@@ -83,7 +83,7 @@ While the application is running, we can check the Vehicle Positions feed by bro
 
 ## Deployment of this application
 
-This application is currently serving data to the [OneBusAway Tampa instance](http://www.usf.edu/onebusaway).  The [OneBusAway Tampa wiki](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki) has a detailed system architecture diagram for this deployment.
+This application is currently serving data to the [OneBusAway Tampa instance](http://tampa.onebusaway.org).  The [OneBusAway Tampa wiki](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki) has a detailed system architecture diagram for this deployment.
 
 Here's example links to view the information in the plain text debugging format:
 
