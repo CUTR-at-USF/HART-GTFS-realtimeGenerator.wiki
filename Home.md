@@ -53,7 +53,18 @@ SELECT [vehicle] as vehicle_id,[latitude],[longitude],[time],[delay],[speed],[be
 [trip] as trip_id,[stop] as stop_id,[sequence] as seq FROM h_BusEvents ORDER BY trip_id, vehicle_id, seq ASC;
 ~~~
 
-Therefore, if you provide a database table with the name `h_BusEvents` with the same column names in the `[]` and some test data, you should be able to pull back this test data and see it formatted in GTFS-realtime.  Sample input data is in a [CSV file here](https://drive.google.com/file/d/0B8oU647elPShLTdQTF9xV2tkYUE/edit?usp=sharing).
+Therefore, if you provide a database table with the name `h_BusEvents` with the same column names in the `[]` and some test data, you should be able to pull back this test data and see it formatted in GTFS-realtime.
+
+Here's example input data:
+
+~~~
+vehicle,latitude,longitude,time,delay,speed,bearing,route,trip,stop,sequence
+1007,-82.458206,27.955198,20:08.0,-300,0,210,2,909728,4648,55
+2306,-82.479233,27.981339,20:23.0,-180,13,270,14,910705,7378,10
+2308,-82.442924,28.073837,19:00.0,-180,5,165,33,911647,605,13
+~~~
+
+Full sample input dataset is in a [CSV file here](https://drive.google.com/file/d/0B8oU647elPShLTdQTF9xV2tkYUE/edit?usp=sharing).
 
 ## Testing the application
 
