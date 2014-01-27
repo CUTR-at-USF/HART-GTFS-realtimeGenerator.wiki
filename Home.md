@@ -53,9 +53,9 @@ SELECT [vehicle] as vehicle_id,[latitude],[longitude],[time],[delay],[speed],[be
 [trip] as trip_id,[stop] as stop_id,[sequence] as seq FROM h_BusEvents ORDER BY trip_id, vehicle_id, seq ASC;
 ~~~
 
-Therefore, if you provide a database table with the name `h_BusEvents` with the same column names in the `[]` and some test data, you should be able to pull back this test data and see it formatted in GTFS-realtime.
+Therefore, if you provide a database table with the name `h_BusEvents` with the same column names in the `[]` and some test data, you should be able to pull back this test data and see it formatted in GTFS-realtime.  Note that your database should return only real-time data for this query - if a route/trip does not have real-time data, that record should not be returned by the query.
 
-Here's example input data:
+Here's example input data, based on actual real-time data for vehicles 1007, 2306, and 2308:
 
 ~~~
 vehicle,latitude,longitude,time,delay,speed,bearing,route,trip,stop,sequence
