@@ -10,6 +10,10 @@ Here's the architecture that is being used, with this project ("HART GTFS-realti
 
 <img src="https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki/HART_OrbCAD_GTFS-realtime_architecture.png" width="690" height="248" align=center title="GTFS-realtime Generator"/>
 
+## Building the project
+
+This project uses [Apache Maven](https://maven.apache.org/), so you'll need to install and configure Maven to run on the command line.  Then, run `mvn package` to create the JAR file.
+
 ## Running the application
 
 ### Setup
